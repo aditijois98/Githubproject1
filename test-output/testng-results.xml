@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-05-05T11:21:24 IST" name="Default suite" finished-at="2026-05-05T11:21:24 IST" duration-ms="165">
+    <groups>
+    </groups>
+    <test started-at="2026-05-05T11:21:24 IST" name="Default test" finished-at="2026-05-05T11:21:24 IST" duration-ms="165">
+      <class name="testngproject.testngday1">
+        <test-method is-config="true" signature="beforesuit()[pri:0, instance:testngproject.testngday1@206a70ef]" started-at="2026-05-05T11:21:24 IST" name="beforesuit" finished-at="2026-05-05T11:21:24 IST" duration-ms="22" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforesuit -->
+        <test-method is-config="true" signature="beforetest()[pri:0, instance:testngproject.testngday1@206a70ef]" started-at="2026-05-05T11:21:24 IST" name="beforetest" finished-at="2026-05-05T11:21:24 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforetest -->
+        <test-method is-config="true" signature="beforeclass()[pri:0, instance:testngproject.testngday1@206a70ef]" started-at="2026-05-05T11:21:24 IST" name="beforeclass" finished-at="2026-05-05T11:21:24 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeclass -->
+        <test-method is-config="true" signature="beforemethod()[pri:0, instance:testngproject.testngday1@206a70ef]" started-at="2026-05-05T11:21:24 IST" name="beforemethod" finished-at="2026-05-05T11:21:24 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforemethod -->
+        <test-method signature="method1()[pri:0, instance:testngproject.testngday1@206a70ef]" started-at="2026-05-05T11:21:24 IST" name="method1" finished-at="2026-05-05T11:21:24 IST" duration-ms="20" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- method1 -->
+        <test-method is-config="true" signature="aftermethod()[pri:0, instance:testngproject.testngday1@206a70ef]" started-at="2026-05-05T11:21:24 IST" name="aftermethod" finished-at="2026-05-05T11:21:24 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftermethod -->
+        <test-method is-config="true" signature="beforemethod()[pri:0, instance:testngproject.testngday1@206a70ef]" started-at="2026-05-05T11:21:24 IST" name="beforemethod" finished-at="2026-05-05T11:21:24 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforemethod -->
+        <test-method signature="method2()[pri:0, instance:testngproject.testngday1@206a70ef]" started-at="2026-05-05T11:21:24 IST" name="method2" finished-at="2026-05-05T11:21:24 IST" duration-ms="5" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- method2 -->
+        <test-method is-config="true" signature="aftermethod()[pri:0, instance:testngproject.testngday1@206a70ef]" started-at="2026-05-05T11:21:24 IST" name="aftermethod" finished-at="2026-05-05T11:21:24 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftermethod -->
+        <test-method is-config="true" signature="beforemethod()[pri:0, instance:testngproject.testngday1@206a70ef]" started-at="2026-05-05T11:21:24 IST" name="beforemethod" finished-at="2026-05-05T11:21:24 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforemethod -->
+        <test-method signature="method3()[pri:0, instance:testngproject.testngday1@206a70ef]" started-at="2026-05-05T11:21:24 IST" name="method3" finished-at="2026-05-05T11:21:24 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- method3 -->
+        <test-method is-config="true" signature="aftermethod()[pri:0, instance:testngproject.testngday1@206a70ef]" started-at="2026-05-05T11:21:24 IST" name="aftermethod" finished-at="2026-05-05T11:21:24 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftermethod -->
+        <test-method is-config="true" signature="afterclass()[pri:0, instance:testngproject.testngday1@206a70ef]" started-at="2026-05-05T11:21:24 IST" name="afterclass" finished-at="2026-05-05T11:21:24 IST" duration-ms="4" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterclass -->
+        <test-method is-config="true" signature="aftertest()[pri:0, instance:testngproject.testngday1@206a70ef]" started-at="2026-05-05T11:21:24 IST" name="aftertest" finished-at="2026-05-05T11:21:24 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftertest -->
+        <test-method is-config="true" signature="aftersuit()[pri:0, instance:testngproject.testngday1@206a70ef]" started-at="2026-05-05T11:21:24 IST" name="aftersuit" finished-at="2026-05-05T11:21:24 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftersuit -->
+      </class> <!-- testngproject.testngday1 -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
